@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At period two the quotient condition disappears. Neighborhoods are in the extended nonnegative reals and the required point must be finite.",
+      "clause": "word",
+      "conclusion": "The exact factors are compared in both directions, so arbitrary shifts with the right language are included.",
+      "definitions": "Central prefixes begin empty. Extending by each directive letter and comparing lengths with every palindromic extension fixes the shortest closure.",
+      "dependencies": "Finite lists, reversal, concatenation, positions and letters in Fin d implement the construction.",
+      "hypotheses": "Periodicity and pairwise distinctness give all cyclic letter orders. Either d equals two or infinitely many runs have length at least three.",
+      "nonvacuity": "Runs of length three and their standard word are eligible. Positive run lengths force start positions to be unbounded.",
+      "quantifiers": "A standard and directive word are existential witnesses for each infinite word. Equality of factor languages tests every finite block.",
+      "scope_and_credit": "Question 8.6 asks for the least accumulation point of K(d). The least element and the unrestricted spectrum are separate questions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single copy and an empty initial segment are permitted. The denominator can never vanish.",
+      "clause": "exponent",
+      "conclusion": "The ratio uses the entire prefix length over the initial length plus one period. Taking the extended supremum retains infinite exponents.",
+      "definitions": "The initial nonrepeated part followed by at least one period implements the prefix UV to a fractional power. Further letters agree at distance equal to the period.",
+      "dependencies": "The formal statement uses the extended nonnegative reals, order and indexing. Proposition 6.1 is used only in the written derivation.",
+      "hypotheses": "The period is positive. The initial segment can be empty. Total length is at least the sum of the initial length and the period.",
+      "nonvacuity": "Taking the whole nonempty prefix as one period gives threshold one for every word.",
+      "quantifiers": "A threshold must work for every lower bound on prefix length, with the initial length, period and repeated part chosen for each bound.",
+      "scope_and_credit": "The exponent is the one in Section 6 of the source paper, including words with unbounded partial quotients.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The cyclic indexing works for short periods and self loops. A capped run uses the extra digit to decide whether all d minus one successors are full.",
+      "clause": "cycle",
+      "conclusion": "The five cases of Theorem 5.10 use the current state. The zero digit with a full following run takes R. The full digit checks whether B is zero. The remaining positive cases distinguish the exceptional penultimate digit.",
+      "definitions": "State w has zeroth entry one. The simultaneous recurrences divide by A plus the second coordinate. The previous digit uses i plus p minus one. The next run h is capped at d minus two.",
+      "dependencies": "Finite periodic digit patterns, positive real states, maxima and conversion of the final score to an extended nonnegative value are explicit.",
+      "hypotheses": "The alphabet bounds, full run rule and presence of a digit A at least three constrain cycles only. A real word has no upper bound on its partial quotients.",
+      "nonvacuity": "The constant pair with A equal to three and C equal to zero is legal. Positivity gives M greater than one. The written proof establishes existence and uniqueness of the normalized periodic state.",
+      "quantifiers": "For each positive cycle length, the digits and the periodic state give a finite set of scores. The maximum is attained at an index smaller than the period.",
+      "scope_and_credit": "Theorem 5.10 supplies the cases. The cutoff and the approximation by cycles are proved separately in the linked maintenance note.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At period two the quotient condition disappears. Neighborhoods are in the extended nonnegative reals and the required point must be finite.",
+      "clause": "value",
+      "conclusion": "The binary value is fixed by the radical. Otherwise the upper envelope of the distinct-value order bounds is finite and is the least member of the derived spectrum.",
+      "definitions": "An injection from Fin (j+1) selects distinct numerical values below a common threshold. Taking the infimum over thresholds and then the supremum over j implements the two ordered limits.",
+      "dependencies": "The claims use the order on ENNReal and the frozen finite cycle equations. The independent written note establishes approximation from both sides.",
+      "hypotheses": "Question 8.6 asks for the least accumulation point of K(d). The least element and the unrestricted spectrum are separate questions.",
+      "nonvacuity": "The family with A equal to three and a single one followed by increasing zero runs gives infinitely many distinct finite cycle values below five.",
+      "quantifiers": "All integer periods from two onward, every neighborhood of the answer, and every other candidate accumulation point are included.",
+      "scope_and_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. The binary case uses Ohnaka and Watanabe, Theorems 0.3 and 0.4. No priority is claimed.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "026c77720d94b0e3bff37795f592f9df6d3880008d94e014dd87740b65a00bc9",
+  "repository": "lean4human-staging/L4H-20270101-173826-0A82-StagingLeastAccumulationPointForEpisturmianExponents",
+  "reviewer_operation": "site-review-hBV25j6ePQyN_VkBfK6ri-TSkl_6jylchf0KC4cnSnU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question 8.6 asks for the least accumulation point of K(d). The least element and the unrestricted spectrum are separate questions. All integer periods from two onward, every neighborhood of the answer, and every other candidate accumulation point are included. An injection from Fin (j+1) selects distinct numerical values below a common threshold. Taking the infimum over thresholds and then the supremum over j implements the two ordered limits. The binary value is fixed by the radical. Otherwise the upper envelope of the distinct-value order bounds is finite and is the least member of the derived spectrum. Both language versions agree. The first reference identifies the original question. The subsequent argument in the second reference is separately identified as written proof. The earlier repository provides only the underlying definitions.",
+  "source_digest": "60e8a323896799003bb04b964f733d0ed7af527e98a4e3d923f11e66c8c8f18d",
+  "target_id": "proposition"
+}

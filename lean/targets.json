@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-173826-0A82-StagingLeastAccumulationPointForEpisturmianExponents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "88fbf8ee8de7f09787e22e0bec03b1aee26732d1298dc04cc0fcaff6e507098a",
+      "source": {
+        "revision": "bf06880a72b246eb0a6cedc3e2fac579e824b6fa",
+        "path": "README.md",
+        "sha256": "60e8a323896799003bb04b964f733d0ed7af527e98a4e3d923f11e66c8c8f18d",
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section 8, Question 8.6, second question, page 46.",
+        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. The binary case uses Ohnaka and Watanabe, Theorems 0.3 and 0.4. No priority is claimed."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $d\\ge2$, let $K(d)$ be the set of Diophantine exponents of the words specified below. Prove that the following finite value is the least accumulation point of $K(d)$ in $[0,+\\infty]$. For $d=2$ take $(26-\\sqrt{10})/9$, with no partial quotient restriction. For $d>2$ let $b_j$ be the infimum of the thresholds bounding at least $j+1$ distinct cycle values from above, for each integer $j\\ge0$. Take $\\sup_{j\\ge0} b_j$. Distinct cycles with the same value count only once. Show that every neighborhood of this answer contains another spectrum point and that no smaller point is an accumulation point.",
+          "title": "Staging test of the least accumulation point of regular episturmian exponents",
+          "value": "Test a fixed formula for the least accumulation point, with numerical duplicates removed."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge2$，记下述词类的丢番图指数全体为 $K(d)$。证明下列有限值为 $K(d)$ 在 $[0,+\\infty]$ 中的最小聚点。若 $d=2$，偏商不受限制，取 $(26-\\sqrt{10})/9$。若 $d>2$，对每个整数 $j\\ge0$，令 $b_j$ 为至少给出 $j+1$ 个不同环值的共同上界的门槛的下确界，取 $\\sup_{j\\ge0} b_j$。不同环给出同一数值时只计一次。证明该答案的每个邻域都含有异于它的谱点，且更小的点均非聚点。",
+          "title": "预发布测试用题｜正则 episturmian 词指数谱的最小聚点",
+          "value": "核对最小聚点的指定公式，按数值去重。"
+        }
+      }
+    }
+  }
 }

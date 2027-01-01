@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "88fbf8ee8de7f09787e22e0bec03b1aee26732d1298dc04cc0fcaff6e507098a",
-      "source": {
-        "revision": "bf06880a72b246eb0a6cedc3e2fac579e824b6fa",
-        "path": "README.md",
-        "sha256": "60e8a323896799003bb04b964f733d0ed7af527e98a4e3d923f11e66c8c8f18d",
-        "authors": [
-          "Jarkko Peltomäki"
-        ],
-        "locator": "Section 8, Question 8.6, second question, page 46.",
-        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. The binary case uses Ohnaka and Watanabe, Theorems 0.3 and 0.4. No priority is claimed."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $d\\ge2$, let $K(d)$ be the set of Diophantine exponents of the words specified below. Prove that the following finite value is the least accumulation point of $K(d)$ in $[0,+\\infty]$. For $d=2$ take $(26-\\sqrt{10})/9$, with no partial quotient restriction. For $d>2$ let $b_j$ be the infimum of the thresholds bounding at least $j+1$ distinct cycle values from above, for each integer $j\\ge0$. Take $\\sup_{j\\ge0} b_j$. Distinct cycles with the same value count only once. Show that every neighborhood of this answer contains another spectrum point and that no smaller point is an accumulation point.",
@@ -35,7 +23,43 @@
           "title": "预发布测试用题｜正则 episturmian 词指数谱的最小聚点",
           "value": "核对最小聚点的指定公式，按数值去重。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At period two the quotient condition disappears. Neighborhoods are in the extended nonnegative reals and the required point must be finite.",
+        "correspondence": {
+          "conclusion": "The binary value is fixed by the radical. Otherwise the upper envelope of the distinct-value order bounds is finite and is the least member of the derived spectrum.",
+          "correspondence": "An injection from Fin (j+1) selects distinct numerical values below a common threshold. Taking the infimum over thresholds and then the supremum over j implements the two ordered limits.",
+          "definitions": "The initial nonrepeated part followed by at least one period implements the prefix UV to a fractional power. Further letters agree at distance equal to the period.",
+          "hypotheses": "Periodicity and pairwise distinctness give all cyclic letter orders. Either d equals two or infinitely many runs have length at least three.",
+          "reviewer": "site-review-hBV25j6ePQyN_VkBfK6ri-TSkl_6jylchf0KC4cnSnU",
+          "scope": "Question 8.6 asks for the least accumulation point of K(d). The least element and the unrestricted spectrum are separate questions.",
+          "source_statement": "Question 8.6 asks for the least accumulation point of K(d). The least element and the unrestricted spectrum are separate questions."
+        },
+        "dependencies": "The claims use the order on ENNReal and the frozen finite cycle equations. The independent written note establishes approximation from both sides.",
+        "domains": "All integer periods from two onward, every neighborhood of the answer, and every other candidate accumulation point are included.",
+        "evidence": {
+          "audit_sha256": "d71c9875e90babcd2b57331cb7a068d8ecb724e2081be7a49ca2e0b26895a34e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "026c77720d94b0e3bff37795f592f9df6d3880008d94e014dd87740b65a00bc9"
+        },
+        "nonvacuity": "The family with A equal to three and a single one followed by increasing zero runs gives infinitely many distinct finite cycle values below five.",
+        "preparer": "site-publication-bf06880a72b246eb0a6cedc3e2fac579e824b6fa",
+        "reviewer": "site-review-hBV25j6ePQyN_VkBfK6ri-TSkl_6jylchf0KC4cnSnU",
+        "source_sha256": "60e8a323896799003bb04b964f733d0ed7af527e98a4e3d923f11e66c8c8f18d",
+        "target_digest": "88fbf8ee8de7f09787e22e0bec03b1aee26732d1298dc04cc0fcaff6e507098a"
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section 8, Question 8.6, second question, page 46.",
+        "path": "README.md",
+        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. The binary case uses Ohnaka and Watanabe, Theorems 0.3 and 0.4. No priority is claimed.",
+        "revision": "bf06880a72b246eb0a6cedc3e2fac579e824b6fa",
+        "sha256": "60e8a323896799003bb04b964f733d0ed7af527e98a4e3d923f11e66c8c8f18d"
+      },
+      "state": "ready",
+      "target_digest": "88fbf8ee8de7f09787e22e0bec03b1aee26732d1298dc04cc0fcaff6e507098a"
     }
   }
 }
